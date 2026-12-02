@@ -1,0 +1,48 @@
+cv:
+  name: Sina Hajikazemi
+  email: sina.hkazemi@gmail.com
+  location: Darmstadt, Germany
+  social_networks:
+    - network: GitHub
+      username: SinaHKazemi
+    - network: LinkedIn
+      username: sinahajikazemi
+
+  sections:
+    Education:
+      - institution: Technical University of Darmstadt
+        location: Darmstadt, Germany
+        url: https://www.tu-darmstadt.de/
+        area: Electrical Engineering
+        studyType: Doctor of Philosophy (PhD)
+        start_date: 2022-11
+
+      - institution: Ferdowsi University of Mashhad
+        location: Mashhad, Iran
+        url: https://www.um.ac.ir/
+        area: Applied Mathematics, Operations Research
+        studyType: Master of Science (MSc)
+        start_date: 2014
+        end_date: 2017
+        highlights:
+          - Integer programming and network flows
+
+      - institution: Sharif University of Technology
+        location: Tehran, Iran
+        url: https://www.sharif.edu/
+        area: Civil Engineering
+        studyType: Bachelor of Science (BSc)
+        start_date: 2010
+        end_date: 2014
+
+    Experience:
+      - company: OPTiBAR
+        position: Co-Founder
+        location: Mashhad, Iran
+        start_date: 2020-05
+        end_date: 2022-11
+
+      - company: Sunflower Industrial Research Company (SIRCo)
+        position: Software Engineer
+        start_date: 2019-04
+        end_date: 2020-10
