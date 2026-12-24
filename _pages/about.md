@@ -18,4 +18,8 @@ latest_posts:
   enabled: false
 ---
 
-Based in Darmstadt, Germany.
+I am a PhD researcher at TU Darmstadt working on optimization methods for energy system planning, in particular on efficiently exploring
+near-optimal solutions to support robust and acceptable decisions.
+
+My background is in operations research and civil engineering, and I enjoy turning mathematical models into usable software, from
+interactive decision-support tools to industrial design automation.
