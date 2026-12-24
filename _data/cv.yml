@@ -22,27 +22,75 @@ cv:
         url: https://www.um.ac.ir/
         area: Applied Mathematics, Operations Research
         studyType: Master of Science (MSc)
-        start_date: 2014
-        end_date: 2017
-        highlights:
-          - Integer programming and network flows
+        start_date: 2014-09
+        end_date: 2017-02
 
       - institution: Sharif University of Technology
         location: Tehran, Iran
         url: https://www.sharif.edu/
         area: Civil Engineering
         studyType: Bachelor of Science (BSc)
-        start_date: 2010
-        end_date: 2014
+        start_date: 2009-09
+        end_date: 2014-07
 
     Experience:
+      - company: Technical University of Darmstadt
+        position: Research Assistant
+        location: Darmstadt, Germany
+        start_date: 2022-11
+        highlights:
+          - Conducted research in a three-year BMBF-funded collaborative project with three external partners
+          - Supervised 6 thesis students (4 Master's, 2 Bachelor's)
+          - Co-organized a one-week retreat for the research lab
+
       - company: OPTiBAR
         position: Co-Founder
         location: Mashhad, Iran
         start_date: 2020-05
         end_date: 2022-11
+        highlights:
+          - Co-founded a startup building optimization-based design automation software for structural engineers
+          - "**Led a team of three developers**, owning the software architecture, development planning and releases"
 
       - company: Sunflower Industrial Research Company (SIRCo)
         position: Software Engineer
+        location: Mashhad, Iran
         start_date: 2019-04
         end_date: 2020-10
+        highlights:
+          - Designed and developed a web-based monitoring platform for a Zigbee IoT sensor network with **100+ nodes**
+          - Built the server-side data pipeline, multi-user dashboard with role-based access levels, and node battery analysis
+          - Implemented missing-node detection with dashboard notifications and an SMS alert system
+          - "Tools used: Python, Flask, Vue.js, Nginx, Zigbee"
+
+    Projects:
+      - name: MGA Compass – Exploring Near-Optimal Energy System Designs
+        url: https://github.com/EINS-TUDa/MGA-Compass
+        highlights:
+          - Real-time web platform for interactively exploring the near-optimal solutions of macro-energy system models
+            ([live demo](https://enormous-raphaela-eins-tu-darmstadt-215a3282.koyeb.app/) on PyPSA-Eur)
+          - Includes MGA Surveyor, an implementation of the G-ORACLE method for PyPSA that maps the near-optimal space with a
+            guaranteed convergence tolerance
+          - "Tools used: Python, PyPSA, Optimization"
+
+      - name: OPTiBAR – Concrete Structure Rebar Detailing
+        url: https://github.com/OPTiBAR/OPTiBAR
+        highlights:
+          - Desktop software that turns CSI SAFE design results for concrete structures into rebar detailing maps (DXF, PDF, Excel)
+          - Optimizes bar lengths to minimize the number of distinct length types while keeping extra steel to a minimum
+          - "Tools used: Python, Optimization"
+
+    Skills:
+      - name: Programming
+        keywords:
+          - Python
+      - name: Technologies
+        keywords:
+          - PyPSA
+          - Optimization tools
+
+    Languages:
+      - name: Persian
+        summary: Native
+      - name: English
+        summary: Fluent
