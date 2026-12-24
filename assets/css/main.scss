@@ -51,3 +51,14 @@
     height: 2rem;
   }
 }
+
+// Site customization: theme color is the CV blue (theme default is purple / cyan)
+:root {
+  --global-theme-color: #004f90;
+  --global-hover-color: #004f90;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #6aa8e8;
+  --global-hover-color: #6aa8e8;
+}
